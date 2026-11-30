@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Geass 3D</title>
+  <style>
+    body {
+      background: #080b16;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 90vh;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>CODE GEASS 3D</h1>
+  <p>O Zero está preparando seu retorno...</p>
+</body>
+</html>
