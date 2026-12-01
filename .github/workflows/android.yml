@@ -28,6 +28,13 @@ jobs:
       - name: Instalar dependências
         run: npm install
 
+      - name: Garantir página inicial
+        run: |
+          mkdir -p www
+          if [ ! -f www/index.html ]; then
+            echo '<html><body><h1>Code Geass 3D</h1></body></html>' > www/index.html
+          fi
+
       - name: Criar projeto Android
         run: npx cap add android
 
